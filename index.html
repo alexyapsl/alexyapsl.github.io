@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alex Yap — AI Transformation &amp; Digital Operations Leader</title>
+<meta name="description" content="Alex Yap — AI Transformation Task Force Leader at Samsung Electronics, Hong Kong. Leading enterprise-wide AI adoption; 13+ years across digital commerce, AI-powered operations and eCommerce strategy.">
+<meta property="og:title" content="Alex Yap — AI Transformation &amp; Digital Operations">
+<meta property="og:description" content="AI transformation & digital operations leader. Leading enterprise-wide AI adoption at Samsung Electronics HK.">
+<meta property="og:url" content="https://alex-yap.com">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='black'/><text x='50' y='70' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='400'>AY</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Roboto+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  /* Design tokens extracted from Figma "Modern Brand Design Studio" (file IaDpPMZAN73Oginfca3hah) */
+  :root {
+    --ink: #000000;
+    --grey: #767676;
+    --hairline: #E9E9E9;
+    --bg: #FFFFFF;
+    --sans: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    --mono: "Roboto Mono", ui-monospace, monospace;
+    --max: 1280px;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; border-radius:0; }
+  html { scroll-behavior:smooth; }
+  body {
+    font-family: var(--sans);
+    background: var(--bg); color: var(--ink);
+    font-size: 16px; line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 40px; }
+  @media (max-width:640px){ .wrap { padding: 0 20px; } }
+  a { color: inherit; }
+
+  /* ---------- Nav (Figma: 1px black bottom border, 20px regular links) ---------- */
+  nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255,255,255,.92); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--ink);
+  }
+  nav .wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+  .brand { font-weight:600; font-size:20px; letter-spacing:-0.03em; text-decoration:none; }
+  nav ul { display:flex; gap:50px; list-style:none; }
+  nav a.navlink {
+    color:var(--ink); text-decoration:none; font-size:20px; font-weight:400; letter-spacing:-0.05em;
+    transition:color .15s;
+  }
+  nav a.navlink:hover { color:var(--grey); }
+  @media (max-width:640px){
+    nav .wrap { overflow-x:auto; scrollbar-width:none; -ms-overflow-style:none; }
+    nav .wrap::-webkit-scrollbar { display:none; }
+    nav ul { gap:20px; flex-shrink:0; } nav a.navlink { font-size:15px; } .brand { font-size:16px; }
+  }
+
+  /* ---------- Hero (Figma H1: Instrument Sans 400, 64px, ls -5%, lh 110%) ---------- */
+  header.hero { padding: 64px 0 72px; }
+  .mono-label {
+    display:block; font-family:var(--mono); font-size:12px; letter-spacing:-0.03em;
+    text-transform:uppercase; color:var(--grey);
+  }
+  .hero .mono-label { margin-bottom:28px; }
+  h1 {
+    font-weight:400; font-size: clamp(2.6rem, 6.4vw, 64px);
+    line-height: 1.1; letter-spacing: -0.05em;
+    max-width: 18ch;
+  }
+  h1 .soft { color: var(--grey); }
+  .hero-grid {
+    margin-top:40px; display:flex; justify-content:space-between; align-items:center;
+    gap:64px; flex-wrap:wrap;
+  }
+  .hero-text { flex:1; min-width:300px; }
+  .hero p.lede {
+    font-size:20px; letter-spacing:0; line-height:1.5;
+    color:var(--ink); max-width:560px;
+  }
+  .proof-line {
+    margin-top:24px; font-family:var(--mono); font-size:13px; letter-spacing:0.03em;
+    text-transform:uppercase; color:#555; line-height:1.6;
+  }
+  .proof-line b { color:var(--ink); font-weight:600; }
+  .hero-cta { margin-top:40px; display:flex; gap:40px; align-items:center; flex-wrap:wrap; }
+  .headshot {
+    width:min(280px, 62vw); aspect-ratio:4/5; object-fit:cover; object-position:50% 32%;
+    flex-shrink:0;
+  }
+
+  /* Figma "Text Link": Instrument Sans 500, 16px, arrow, grey→black on hover */
+  .tlink {
+    display:inline-flex; align-items:center; gap:6px; text-decoration:none;
+    font-weight:500; font-size:16px; letter-spacing:-0.03em; color:var(--grey);
+    transition:color .15s;
+  }
+  .tlink:hover { color:var(--ink); }
+  .tlink.strong { color:var(--ink); }
+  .tlink.strong:hover { color:var(--grey); }
+  .tlink .arr { transition:transform .15s; }
+  .tlink:hover .arr { transform:translateX(4px); }
+
+  .meta-row {
+    margin-top:48px; padding-top:20px; border-top:1px solid var(--hairline);
+    display:flex; gap:48px; flex-wrap:wrap;
+  }
+  .meta-row span, .meta-row a {
+    font-family:var(--mono); font-size:13px; letter-spacing:0.03em; text-transform:uppercase;
+    color:#555; text-decoration:none;
+  }
+  .meta-row a:hover { color:var(--ink); }
+
+  /* ---------- Sections ---------- */
+  section { padding: 100px 0; border-top:1px solid var(--hairline); }
+  .sec-label { margin-bottom:56px; }
+  .sec-head { display:flex; justify-content:space-between; align-items:baseline; gap:24px; flex-wrap:wrap; }
+  h2 {
+    font-weight:400; font-size:30px; letter-spacing:-0.03em; line-height:1.1;
+  }
+  .sub { color:var(--grey); margin:10px 0 0; font-size:16px; letter-spacing:0; max-width:520px; }
+  .sec-body { margin-top:64px; }
+
+  /* ---------- Stats ---------- */
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:40px; }
+  .stat { border-top:1px solid var(--ink); padding-top:20px; }
+  .stat b { display:block; font-size:64px; font-weight:400; letter-spacing:-0.05em; line-height:1.1; }
+  .stat span { display:block; margin-top:16px; color:var(--grey); font-size:16px; letter-spacing:0; line-height:1.4; }
+
+  /* ---------- Timeline ---------- */
+  .timeline { border-top:1px solid var(--ink); }
+  .t-item {
+    display:grid; grid-template-columns: 240px 1fr; gap:48px;
+    padding:44px 0; border-bottom:1px solid var(--hairline);
+  }
+  .t-when { font-family:var(--mono); font-size:13px; letter-spacing:0.03em; text-transform:uppercase; color:#555; line-height:1.6; }
+  .t-role { font-weight:600; font-size:19px; letter-spacing:-0.02em; }
+  .t-org { color:var(--grey); font-weight:600; font-size:16px; letter-spacing:0; margin:4px 0 16px; }
+  .t-item p { color:var(--ink); font-size:16px; letter-spacing:0; max-width:680px; line-height:1.55; }
+  .t-tags { margin-top:20px; display:flex; gap:10px; flex-wrap:wrap; }
+  .tag {
+    font-family:var(--mono); font-size:12px; letter-spacing:-0.03em; text-transform:uppercase;
+    color:var(--grey); border:1px solid var(--hairline); padding:6px 12px;
+  }
+  @media (max-width:720px){ .t-item { grid-template-columns:1fr; gap:12px; } }
+
+  /* ---------- Focus list (editorial rows like Figma project list) ---------- */
+  .cards { border-top:1px solid var(--ink); }
+  .card {
+    display:grid; grid-template-columns: 60px 1fr; gap:32px;
+    padding:44px 0; border-bottom:1px solid var(--hairline);
+  }
+  .card .num { font-family:var(--mono); font-size:12px; letter-spacing:-0.03em; color:var(--grey); padding-top:6px; }
+  .card h3 { font-size:30px; font-weight:400; letter-spacing:-0.03em; line-height:1.1; margin-bottom:14px; }
+  .card p { color:var(--grey); font-size:16px; letter-spacing:0; max-width:640px; line-height:1.55; }
+  @media (max-width:720px){ .card { grid-template-columns:1fr; gap:8px; } }
+
+  /* ---------- Credentials ---------- */
+  .two-col { display:grid; grid-template-columns:1fr 1fr; gap:80px; }
+  @media (max-width:720px){ .two-col { grid-template-columns:1fr; gap:56px; } }
+  h3.block-label { font-family:var(--mono); font-size:12px; font-weight:400; letter-spacing:-0.03em; text-transform:uppercase; color:var(--grey); margin-bottom:20px; }
+  .list-tight { list-style:none; border-top:1px solid var(--ink); }
+  .list-tight li { padding:16px 0; border-bottom:1px solid var(--hairline); color:var(--ink); font-size:16px; letter-spacing:0; line-height:1.5; }
+  .chip-row { display:flex; flex-wrap:wrap; gap:10px; }
+  .chip {
+    font-family:var(--mono); font-size:12px; letter-spacing:-0.03em; text-transform:uppercase;
+    border:1px solid var(--ink); padding:8px 14px; color:var(--ink);
+  }
+  .block-gap { margin-top:56px; }
+
+  /* ---------- Contact (black block, white type) ---------- */
+  section#contact { background:var(--ink); color:#fff; border-top:none; }
+  section#contact .mono-label { color:var(--grey); }
+  section#contact h2 { font-size: clamp(2.4rem, 6vw, 64px); letter-spacing:-0.05em; max-width:16ch; }
+  section#contact .sub { color:var(--grey); margin-top:20px; font-size:20px; letter-spacing:0; }
+  .contact-cta { margin-top:64px; display:flex; gap:48px; flex-wrap:wrap; }
+  .contact-cta .tlink { color:#fff; font-size:20px; }
+  .contact-cta .tlink:hover { color:var(--grey); }
+
+  footer {
+    padding:32px 40px; max-width:var(--max); margin:0 auto;
+    display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
+  }
+  footer span, footer a {
+    font-family:var(--mono); font-size:12px; letter-spacing:-0.03em; text-transform:uppercase;
+    color:var(--grey); text-decoration:none;
+  }
+  footer a:hover { color:var(--ink); }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Alex Yap</a>
+    <ul>
+      <li><a class="navlink" href="#experience">Experience</a></li>
+      <li><a class="navlink" href="#focus">Focus</a></li>
+      <li><a class="navlink" href="#credentials">Credentials</a></li>
+      <li><a class="navlink" href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="mono-label">Hong Kong · AI Transformation · D2C · eCommerce</span>
+    <h1>AI transformation &amp; <span class="soft">digital operations</span> leader.</h1>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="lede">
+          I lead company-wide AI transformation at Samsung Electronics Hong Kong —
+          appointed by the Subsidiary President, delivered alongside my role as
+          Head of D2C Operations &amp; Innovation.
+        </p>
+        <p class="proof-line"><b>4/4</b> flagship AI builds in 2 months · <b>≥80%</b> task-time saved each · <b>USD 40M+</b> D2C business · <b>13+</b> years</p>
+        <div class="hero-cta">
+          <a class="tlink strong" href="#contact">Get in touch <span class="arr">→</span></a>
+          <a class="tlink" href="https://www.linkedin.com/in/alexyapsl" target="_blank" rel="noopener">LinkedIn <span class="arr">↗</span></a>
+        </div>
+      </div>
+      <img class="headshot" src="headshot.jpg" alt="Alex Yap">
+    </div>
+    <div class="meta-row">
+      <span>Hong Kong SAR</span>
+      <a href="mailto:alex.sl.yap@gmail.com">alex.sl.yap@gmail.com</a>
+      <a href="https://www.linkedin.com/in/alexyapsl" target="_blank" rel="noopener">linkedin.com/in/alexyapsl</a>
+    </div>
+  </div>
+</header>
+
+<section id="snapshot">
+  <div class="wrap">
+    <span class="mono-label sec-label">01 — Snapshot</span>
+    <div class="sec-head">
+      <h2>The short version.</h2>
+    </div>
+    <div class="sec-body">
+      <div class="stats">
+        <div class="stat"><b>13+</b><span>years in digital commerce &amp; operations</span></div>
+        <div class="stat"><b>4/4</b><span>flagship AI projects delivered in 2 months — each ≥80% task-time saved</span></div>
+        <div class="stat"><b>40</b><span>person cross-department AI adoption network built at Samsung HK</span></div>
+        <div class="stat"><b>10</b><span>years agency-side — eCommerce strategy for global brands</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <span class="mono-label sec-label">02 — Experience</span>
+    <div class="sec-head">
+      <h2>Brand side and agency side.</h2>
+      <p class="sub">Strategy through execution.</p>
+    </div>
+    <div class="sec-body">
+      <div class="timeline">
+
+        <div class="t-item">
+          <div class="t-when">Oct 2026 – Present<br>at Samsung since Dec 2022</div>
+          <div>
+            <div class="t-role">AI Transformation Task Force Leader</div>
+            <div class="t-org">Samsung Electronics · Hong Kong — concurrent appointment, sponsored by the Subsidiary President</div>
+            <p>
+              Appointed by the Subsidiary President to lead the enterprise-wide AI transformation
+              program. Designed a company-wide AI use-case discovery process and prioritized a
+              15-project portfolio on a complexity × time-saved matrix.
+            </p>
+            <p>
+              Delivered all 4 flagship builds within 2 months into daily team use — before/after time
+              studies showed each cutting task time by at least 80%, an estimated 800 person-hours
+              annualized — self-sufficiently, under a single-LLM tool constraint and minimal HQ support.
+              Built a 40-person cross-department AI network that shifted company sentiment from
+              skepticism to active demand.
+            </p>
+            <p>
+              Guardrails beyond the global enterprise policy: personal-data workflows run on a
+              self-contained local small-language-model solution (in daily departmental use), with a
+              local-redaction pipeline and an org-wide prompt policy in development.
+            </p>
+            <div class="t-tags">
+              <span class="tag">AI transformation</span><span class="tag">Change management</span>
+              <span class="tag">C-suite sponsorship</span><span class="tag">LLM workflow design</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="t-item">
+          <div class="t-when">Oct 2025 – Present<br>at Samsung since Dec 2022</div>
+          <div>
+            <div class="t-role">Head of D2C Operations &amp; Innovation</div>
+            <div class="t-org">Samsung Electronics · Hong Kong — incl. Senior Manager, Digital Experience (Feb 2024 – Oct 2025) &amp; D2C Project Manager (Dec 2022 – Jan 2024)</div>
+            <p>
+              Run Samsung Hong Kong's Direct-to-Consumer online business (USD 40M+ revenue) — operations,
+              innovation and platform technology — leading a team of 2 plus external partner teams across
+              4 markets (Hong Kong, Mainland China, Vietnam, India). Ship AI-powered tooling on the D2C
+              platform and lead cross-functional projects across efficiency, customer experience and revenue.
+            </p>
+            <div class="t-tags">
+              <span class="tag">D2C strategy</span><span class="tag">AI adoption</span>
+              <span class="tag">Operations leadership</span><span class="tag">Cross-functional delivery</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="t-item">
+          <div class="t-when">May 2021 – Oct 2022<br>at Wave Commerce 10 years</div>
+          <div>
+            <div class="t-role">Head of eCommerce</div>
+            <div class="t-org">Wave Commerce · Hong Kong — Manager, Sep 2012 – May 2021</div>
+            <p>
+              Led the eCommerce service team helping brands set up and grow their online businesses:
+              consultancy, store setup and enhancement, and conversion-focused digital advertising.
+              Managed multi-year client relationships and guided customers' end-to-end digital strategy
+              for brands in education services, trade events and consumer retail.
+            </p>
+            <div class="t-tags">
+              <span class="tag">eCommerce consulting</span><span class="tag">Client leadership</span>
+              <span class="tag">Conversion marketing</span><span class="tag">Team management</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="t-item">
+          <div class="t-when">Aug 2012 – Sep 2012</div>
+          <div>
+            <div class="t-role">Product Executive</div>
+            <div class="t-org">AppGreen Limited · Hong Kong</div>
+            <p>
+              Product and business development for a mobile commerce platform — streamlined the
+              engagement model for newly acquired customers and strengthened the business plan's
+              value proposition.
+            </p>
+          </div>
+        </div>
+
+        <div class="t-item">
+          <div class="t-when">Jul 2010 – Jun 2012</div>
+          <div>
+            <div class="t-role">Senior Supervisor, Supply Chain Solutions</div>
+            <div class="t-org">Li &amp; Fung Limited — LF Logistics · Hong Kong &amp; Kuala Lumpur — prev. Management Trainee</div>
+            <p>
+              Management trainee rotated through LF Logistics, then Senior Supervisor in Supply Chain
+              Solutions based in Kuala Lumpur — supply chain and business analysis for a global
+              sourcing and logistics group.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="focus">
+  <div class="wrap">
+    <span class="mono-label sec-label">03 — Focus</span>
+    <div class="sec-head">
+      <h2>What I do best.</h2>
+      <p class="sub">Where I create the most value.</p>
+    </div>
+    <div class="sec-body">
+      <div class="cards">
+        <div class="card">
+          <span class="num">A.</span>
+          <div>
+            <h3>AI-Powered Operations</h3>
+            <p>Applying AI and agentic tooling to real business operations — from internal automation and
+            conversational AI to data-driven process improvement, with guardrails that make adoption safe.</p>
+          </div>
+        </div>
+        <div class="card">
+          <span class="num">B.</span>
+          <div>
+            <h3>D2C &amp; eCommerce Strategy</h3>
+            <p>End-to-end ownership of direct-to-consumer businesses: platform, customer experience,
+            operations, and the revenue levers that connect them. A decade agency-side, now brand-side
+            at global scale.</p>
+          </div>
+        </div>
+        <div class="card">
+          <span class="num">C.</span>
+          <div>
+            <h3>Cross-Functional Delivery</h3>
+            <p>Project and stakeholder management across departments, regions and vendors — turning
+            ambiguous innovation mandates into shipped, measurable outcomes.</p>
+          </div>
+        </div>
+        <div class="card">
+          <span class="num">D.</span>
+          <div>
+            <h3>Asia Market Fluency</h3>
+            <p>Career built across Hong Kong and Malaysia. Native Mandarin, professional English,
+            Cantonese and Malay, plus working Japanese — effective with teams and customers across the region.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="credentials">
+  <div class="wrap">
+    <span class="mono-label sec-label">04 — Credentials</span>
+    <div class="sec-head">
+      <h2>Education &amp; skills.</h2>
+      <p class="sub">Certifications and languages.</p>
+    </div>
+    <div class="sec-body">
+      <div class="two-col">
+        <div>
+          <h3 class="block-label">Education</h3>
+          <ul class="list-tight">
+            <li><b>The Hong Kong University of Science and Technology</b> — BEng, Industrial Engineering &amp; Logistics Management (2007–2010)</li>
+            <li><b>Georgia Institute of Technology</b> — Exchange Program, Industrial &amp; Systems Engineering (2009)</li>
+          </ul>
+          <div class="block-gap">
+            <h3 class="block-label">Certifications</h3>
+            <ul class="list-tight">
+              <li>Agentic AI Fundamentals: Architectures, Frameworks, and Applications — LinkedIn, 2025</li>
+              <li>Agentic AI for Developers: Concepts and Application for Enterprises — LinkedIn, 2025</li>
+              <li>AI Fundamentals — Google, 2026</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <h3 class="block-label">Languages</h3>
+          <div class="chip-row">
+            <span class="chip">Mandarin — Native</span>
+            <span class="chip">English — Professional</span>
+            <span class="chip">Cantonese — Professional</span>
+            <span class="chip">Malay — Professional</span>
+            <span class="chip">Japanese — Limited working</span>
+            <span class="chip">Min Nan — Elementary</span>
+          </div>
+          <div class="block-gap">
+            <h3 class="block-label">Core Skills</h3>
+            <div class="chip-row">
+              <span class="chip">Enterprise GenAI Adoption</span>
+              <span class="chip">Agentic AI Workflows</span>
+              <span class="chip">AI Transformation</span>
+              <span class="chip">Stakeholder Management</span>
+              <span class="chip">Business Strategy</span>
+              <span class="chip">eCommerce Operations</span>
+              <span class="chip">Project Management</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <span class="mono-label sec-label">05 — Contact</span>
+    <h2>Let's talk</h2>
+    <p class="sub">Open to conversations about AI transformation leadership, AI in operations, and digital commerce in Asia.</p>
+    <div class="contact-cta">
+      <a class="tlink" href="mailto:alex.sl.yap@gmail.com">alex.sl.yap@gmail.com <span class="arr">→</span></a>
+      <a class="tlink" href="https://www.linkedin.com/in/alexyapsl" target="_blank" rel="noopener">LinkedIn <span class="arr">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 Alex Yap</span>
+  <span>Hong Kong SAR</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+
+</body>
+</html>
