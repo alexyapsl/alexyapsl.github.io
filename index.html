@@ -59,7 +59,7 @@
   /* ---------- Hero (Figma H1: Instrument Sans 400, 64px, ls -5%, lh 110%) ---------- */
   header.hero { padding: 64px 0 72px; }
   .mono-label {
-    display:block; font-family:var(--mono); font-size:12px; letter-spacing:-0.03em;
+    display:block; font-family:var(--mono); font-size:12px; letter-spacing:0.03em;
     text-transform:uppercase; color:var(--grey);
   }
   .hero .mono-label { margin-bottom:28px; }
@@ -83,6 +83,7 @@
     text-transform:uppercase; color:#555; line-height:1.6;
   }
   .proof-line b { color:var(--ink); font-weight:600; }
+  .proof-line .pl { white-space:nowrap; }
   .hero-cta { margin-top:40px; display:flex; gap:40px; align-items:center; flex-wrap:wrap; }
   .headshot {
     width:min(280px, 62vw); aspect-ratio:4/5; object-fit:cover; object-position:50% 32%;
@@ -137,10 +138,11 @@
   .t-role { font-weight:600; font-size:19px; letter-spacing:-0.02em; }
   .t-org { color:var(--grey); font-weight:600; font-size:16px; letter-spacing:0; margin:4px 0 16px; }
   .t-item p { color:var(--ink); font-size:16px; letter-spacing:0; max-width:680px; line-height:1.55; }
+  .t-item p + p { margin-top:14px; }
   .t-tags { margin-top:20px; display:flex; gap:10px; flex-wrap:wrap; }
   .tag {
-    font-family:var(--mono); font-size:12px; letter-spacing:-0.03em; text-transform:uppercase;
-    color:var(--grey); border:1px solid var(--hairline); padding:6px 12px;
+    font-family:var(--mono); font-size:12px; letter-spacing:0.03em; text-transform:uppercase;
+    color:#555; border:1px solid var(--hairline); padding:6px 12px;
   }
   @media (max-width:720px){ .t-item { grid-template-columns:1fr; gap:12px; } }
 
@@ -150,21 +152,21 @@
     display:grid; grid-template-columns: 60px 1fr; gap:32px;
     padding:44px 0; border-bottom:1px solid var(--hairline);
   }
-  .card .num { font-family:var(--mono); font-size:12px; letter-spacing:-0.03em; color:var(--grey); padding-top:6px; }
+  .card .num { font-family:var(--mono); font-size:12px; letter-spacing:0.03em; color:var(--grey); padding-top:6px; }
   .card h3 { font-size:30px; font-weight:400; letter-spacing:-0.03em; line-height:1.1; margin-bottom:14px; }
-  .card p { color:var(--grey); font-size:16px; letter-spacing:0; max-width:640px; line-height:1.55; }
+  .card p { color:#3d3d3d; font-size:16px; letter-spacing:0; max-width:640px; line-height:1.55; }
   @media (max-width:720px){ .card { grid-template-columns:1fr; gap:8px; } }
 
   /* ---------- Credentials ---------- */
   .two-col { display:grid; grid-template-columns:1fr 1fr; gap:80px; }
   @media (max-width:720px){ .two-col { grid-template-columns:1fr; gap:56px; } }
-  h3.block-label { font-family:var(--mono); font-size:12px; font-weight:400; letter-spacing:-0.03em; text-transform:uppercase; color:var(--grey); margin-bottom:20px; }
+  h3.block-label { font-family:var(--mono); font-size:12px; font-weight:400; letter-spacing:0.03em; text-transform:uppercase; color:var(--grey); margin-bottom:20px; }
   .list-tight { list-style:none; border-top:1px solid var(--ink); }
   .list-tight li { padding:16px 0; border-bottom:1px solid var(--hairline); color:var(--ink); font-size:16px; letter-spacing:0; line-height:1.5; }
   .chip-row { display:flex; flex-wrap:wrap; gap:10px; }
   .chip {
-    font-family:var(--mono); font-size:12px; letter-spacing:-0.03em; text-transform:uppercase;
-    border:1px solid var(--ink); padding:8px 14px; color:var(--ink);
+    font-family:var(--mono); font-size:12px; letter-spacing:0.03em; text-transform:uppercase;
+    border:1px solid var(--ink); padding:8px 14px; color:#555;
   }
   .block-gap { margin-top:56px; }
 
@@ -172,7 +174,7 @@
   section#contact { background:var(--ink); color:#fff; border-top:none; }
   section#contact .mono-label { color:var(--grey); }
   section#contact h2 { font-size: clamp(2.4rem, 6vw, 64px); letter-spacing:-0.05em; max-width:16ch; }
-  section#contact .sub { color:var(--grey); margin-top:20px; font-size:20px; letter-spacing:0; }
+  section#contact .sub { color:#a3a3a3; margin-top:20px; font-size:20px; letter-spacing:0; }
   .contact-cta { margin-top:64px; display:flex; gap:48px; flex-wrap:wrap; }
   .contact-cta .tlink { color:#fff; font-size:20px; }
   .contact-cta .tlink:hover { color:var(--grey); }
@@ -182,7 +184,7 @@
     display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
   }
   footer span, footer a {
-    font-family:var(--mono); font-size:12px; letter-spacing:-0.03em; text-transform:uppercase;
+    font-family:var(--mono); font-size:12px; letter-spacing:0.03em; text-transform:uppercase;
     color:var(--grey); text-decoration:none;
   }
   footer a:hover { color:var(--ink); }
@@ -213,7 +215,7 @@
           appointed by the Subsidiary President, delivered alongside my role as
           Head of D2C Operations &amp; Innovation.
         </p>
-        <p class="proof-line"><b>4/4</b> flagship AI builds in 2 months · <b>≥80%</b> task-time saved each · <b>USD 40M+</b> D2C business supported · <b>10y</b> agency + <b>4y</b> brand</p>
+        <p class="proof-line"><span class="pl"><b>4/4</b> flagship AI builds in 2 months</span> · <span class="pl"><b>≥80%</b> task-time saved each</span> · <span class="pl"><b>USD 40M+</b> D2C business supported</span> · <span class="pl"><b>10y</b> agency + <b>4y</b> brand</span></p>
         <div class="hero-cta">
           <a class="tlink strong" href="#contact">Get in touch <span class="arr">→</span></a>
           <a class="tlink" href="https://www.linkedin.com/in/alexyapsl" target="_blank" rel="noopener">LinkedIn <span class="arr">↗</span></a>
